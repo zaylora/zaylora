@@ -5,14 +5,14 @@
 <h1 align="center">Hi there, I'm Smooth 👋</h1>
 
 <p align="center">
-  <b>前端工程师 · AI-native 产品与 Agent 应用探索者 🚀</b>
+  <b>AI全栈开发工程师 · AI-native 产品与 Agent 应用探索者 🚀</b>
 </p>
 
 ---
 
 ## 📌 关于我
 
-你好呀！我是 Smooth，目前是一名前端开发工程师，正在探索 AI 的更多可能。
+你好呀！我是 Smooth，目前是一名AI全栈开发工程师，正在探索 AI 的更多可能。
 
 我关注 AI Agent、AI 创作工具和开发者工具，喜欢把想法拆成可运行、可验证的产品。
 
